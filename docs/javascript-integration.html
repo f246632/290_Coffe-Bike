@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee-Bike Berlin - JavaScript Integration Guide</title>
+    <link rel="stylesheet" href="../css/interactive.css">
+</head>
+<body>
+
+<!-- ============================================
+     NAVIGATION EXAMPLE
+     ============================================ -->
+
+<nav class="navbar">
+    <div class="container">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+
+        <!-- Mobile menu toggle -->
+        <button class="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- ============================================
+     PAGE LOADER
+     ============================================ -->
+
+<div class="page-loader">
+    <div class="loader-spinner"></div>
+</div>
+
+<!-- ============================================
+     SCROLL ANIMATIONS EXAMPLE
+     ============================================ -->
+
+<section id="about">
+    <div class="container">
+        <h2 class="fade-in">About Coffee-Bike Berlin</h2>
+        <p class="slide-up">Premium mobile coffee experience...</p>
+        <div class="slide-left">Content slides in from left</div>
+        <div class="slide-right">Content slides in from right</div>
+        <div class="zoom-in">Content zooms in</div>
+    </div>
+</section>
+
+<!-- ============================================
+     ANIMATED COUNTER EXAMPLE
+     ============================================ -->
+
+<section id="stats">
+    <div class="container">
+        <div class="stat-item">
+            <div data-counter="10" data-duration="2000">10</div>
+            <p>Years Experience</p>
+        </div>
+        <div class="stat-item">
+            <div data-counter="5000">5000</div>
+            <p>Happy Customers</p>
+        </div>
+        <div class="stat-item">
+            <div data-counter="50000">50000</div>
+            <p>Cups Served</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     GALLERY WITH LIGHTBOX
+     ============================================ -->
+
+<section id="gallery" class="gallery">
+    <div class="container">
+        <h2>Our Gallery</h2>
+        <div class="gallery-grid">
+            <!-- Images will trigger lightbox on click -->
+            <img src="../images/coffee1.jpg" alt="Coffee preparation" loading="lazy">
+            <img src="../images/coffee2.jpg" alt="Coffee bike" loading="lazy" data-full="../images/coffee2-full.jpg">
+            <img src="../images/coffee3.jpg" alt="Espresso" loading="lazy" data-caption="Perfect espresso every time">
+            <!-- Add more images as needed -->
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     LAZY LOADING IMAGES EXAMPLE
+     ============================================ -->
+
+<section id="menu">
+    <div class="container">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <!-- Use data-src for lazy loading -->
+            <img data-src="../images/menu1.jpg" alt="Espresso" loading="lazy">
+            <img data-src="../images/menu2.jpg" alt="Cappuccino" loading="lazy">
+            <img data-src="../images/menu3.jpg" alt="Latte" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     TESTIMONIALS CAROUSEL
+     ============================================ -->
+
+<section id="testimonials">
+    <div class="container">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonials-carousel">
+            <div class="carousel-track">
+                <div class="carousel-slide testimonial-item">
+                    <p>"Best coffee in Berlin!"</p>
+                    <cite>- Maria Schmidt</cite>
+                </div>
+                <div class="carousel-slide testimonial-item">
+                    <p>"Amazing service and quality"</p>
+                    <cite>- Thomas Weber</cite>
+                </div>
+                <div class="carousel-slide testimonial-item">
+                    <p>"Perfect for events"</p>
+                    <cite>- Anna Müller</cite>
+                </div>
+            </div>
+
+            <!-- Navigation will be added by JavaScript -->
+        </div>
+    </div>
+</section>
+
+<!-- ============================================
+     CONTACT FORM WITH VALIDATION
+     ============================================ -->
+
+<section id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form id="contact-form" class="contact-form">
+            <div class="form-group">
+                <label for="name">Name *</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    minlength="2"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    required
+                    minlength="10"
+                    rows="5"
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- ============================================
+     GOOGLE MAPS
+     ============================================ -->
+
+<section id="location">
+    <div class="container">
+        <h2>Find Us</h2>
+        <div id="map"></div>
+    </div>
+</section>
+
+<!-- ============================================
+     INSTAGRAM FEED
+     ============================================ -->
+
+<section id="instagram">
+    <div class="container">
+        <h2>Follow Us on Instagram</h2>
+        <div id="instagram-feed"></div>
+    </div>
+</section>
+
+<!-- ============================================
+     PARALLAX EXAMPLE
+     ============================================ -->
+
+<section class="parallax-section">
+    <div class="container">
+        <img
+            src="../images/coffee-cup.png"
+            alt="Coffee cup"
+            data-parallax="0.5"
+        >
+    </div>
+</section>
+
+<!-- ============================================
+     JAVASCRIPT INCLUDES
+     ============================================ -->
+
+<!-- Google Maps API (replace YOUR_API_KEY with actual key) -->
+<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY" async defer></script>
+
+<!-- Main JavaScript -->
+<script src="../js/main.js"></script>
+
+<!-- Gallery JavaScript -->
+<script src="../js/gallery.js"></script>
+
+<!-- ============================================
+     USAGE EXAMPLES IN JAVASCRIPT
+     ============================================ -->
+
+<script>
+// Examples of how to use the JavaScript modules
+
+// 1. SMOOTH SCROLLING
+// Automatically handled by Navigation class for all anchor links
+// Or call manually:
+// window.CoffeeBike.smoothScrollTo('#contact', 1000);
+
+// 2. MOBILE MENU
+// Automatically initialized
+// Access globally: window.mobileMenu.open() or .close()
+
+// 3. FORM VALIDATION
+// Automatically validates #contact-form or .contact-form
+// Real-time validation as user types
+// Shows success/error messages
+
+// 4. GALLERY LIGHTBOX
+// Automatically handles all images in .gallery
+// Click any image to open lightbox
+// Keyboard: Arrow keys to navigate, Escape to close
+// Mouse: Click arrows or swipe on mobile
+
+// 5. SCROLL ANIMATIONS
+// Add classes: .fade-in, .slide-up, .slide-left, .slide-right, .zoom-in
+// Elements animate when they enter viewport
+
+// 6. LAZY LOADING
+// Use: <img data-src="path/to/image.jpg" loading="lazy">
+// Images load as user scrolls near them
+
+// 7. COUNTER ANIMATION
+// Use: <div data-counter="100" data-duration="2000">100</div>
+// Animates when element enters viewport
+
+// 8. CAROUSEL
+// Automatically initializes .testimonials-carousel or .carousel
+// Auto-plays with 5 second intervals
+// Pauses on hover
+
+// 9. GOOGLE MAPS
+// Automatically initializes #map element
+// Customize coordinates in main.js
+
+// 10. INSTAGRAM FEED
+// Automatically initializes #instagram-feed
+// Shows follow button with placeholder images
+
+// CUSTOM INITIALIZATION (if needed)
+// document.addEventListener('DOMContentLoaded', function() {
+//     // Custom gallery with options
+//     new GalleryLightbox('.custom-gallery', {
+//         enableZoom: true,
+//         showThumbnails: true,
+//         enableKeyboard: true
+//     });
+//
+//     // Custom carousel
+//     new Carousel('.custom-carousel');
+//
+//     // Custom form validator
+//     new FormValidator('#custom-form');
+// });
+</script>
+
+<!-- ============================================
+     COFFEE STEAM ANIMATION (SVG)
+     ============================================ -->
+
+<style>
+.coffee-steam {
+    position: relative;
+}
+
+.steam {
+    animation: steam-rise 3s ease-in-out infinite;
+    opacity: 0.6;
+}
+
+.steam:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.steam:nth-child(3) {
+    animation-delay: 1s;
+}
+
+@keyframes steam-rise {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 0.3;
+    }
+    100% {
+        transform: translateY(-40px) scale(1.2);
+        opacity: 0;
+    }
+}
+</style>
+
+<svg class="coffee-steam" width="100" height="100" viewBox="0 0 100 100">
+    <!-- Coffee cup -->
+    <path d="M 20 60 L 30 90 L 70 90 L 80 60 Z" fill="#6B4423"/>
+
+    <!-- Steam paths -->
+    <path class="steam" d="M 35 55 Q 35 40 40 30" stroke="#A67C52" stroke-width="2" fill="none"/>
+    <path class="steam" d="M 50 55 Q 50 40 55 25" stroke="#A67C52" stroke-width="2" fill="none"/>
+    <path class="steam" d="M 65 55 Q 65 40 60 30" stroke="#A67C52" stroke-width="2" fill="none"/>
+</svg>
+
+<!-- ============================================
+     ADDITIONAL INTERACTIVE ELEMENTS
+     ============================================ -->
+
+<!-- Hover Effects -->
+<div class="hover-lift">
+    <div class="card">Content lifts on hover</div>
+</div>
+
+<div class="hover-scale">
+    <img src="../images/coffee.jpg" alt="Coffee">
+</div>
+
+<!-- CTA Button with Ripple Effect -->
+<style>
+.btn-cta {
+    position: relative;
+    overflow: hidden;
+    background: var(--coffee-brown);
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(107, 68, 35, 0.3);
+}
+
+.btn-cta::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn-cta:active::before {
+    width: 300px;
+    height: 300px;
+}
+</style>
+
+<button class="btn-cta">Book Coffee-Bike</button>
+
+</body>
+</html>

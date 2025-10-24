@@ -1,0 +1,349 @@
+{
+  "restaurant_name": "Coffee-Bike Berlin (Claudia Brose)",
+  "cuisine_type": "Premium Mobile Coffee & Light Refreshments",
+  "menu_style": "Mobile Coffee Bar",
+  "last_updated": "2025-10-25",
+  "price_disclosure": "Individual prices not publicly listed. Event catering pricing available upon request.",
+  "coffee_brand": "Caferino (Coffee-Bike proprietary brand)",
+  "preparation_method": "Freshly ground beans on exclusive portafilter espresso machine",
+
+  "menu_categories": [
+    {
+      "category": "Coffee Specialties",
+      "description": "Expertly crafted espresso-based drinks prepared by professional barista",
+      "icon": "☕",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Classic Italian espresso shot - intense, aromatic, perfectly extracted",
+          "size_options": ["Single", "Double"],
+          "price": "Available on request",
+          "ingredients": "Caferino coffee beans",
+          "allergens": [],
+          "vegan_option": true,
+          "popular": true
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Traditional cappuccino with velvety steamed milk foam",
+          "size_options": ["Regular", "Large"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, steamed milk, milk foam",
+          "allergens": ["Milk"],
+          "vegan_option": true,
+          "vegan_note": "Available with plant-based milk alternatives",
+          "popular": true,
+          "features": ["Latte art"]
+        },
+        {
+          "name": "Flat White",
+          "description": "Smooth espresso with micro-foam milk - Australian specialty",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "ingredients": "Double shot Caferino espresso, micro-foam steamed milk",
+          "allergens": ["Milk"],
+          "vegan_option": true,
+          "popular": true
+        },
+        {
+          "name": "Latte",
+          "description": "Creamy espresso with steamed milk, beautifully crafted latte art",
+          "size_options": ["Regular", "Large"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, steamed milk",
+          "allergens": ["Milk"],
+          "vegan_option": true,
+          "features": ["Latte art", "Customizable milk options"],
+          "popular": true
+        },
+        {
+          "name": "Latte Macchiato",
+          "description": "Layered espresso and steamed milk drink served in tall glass",
+          "size_options": ["Regular", "Large"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, steamed milk, milk foam",
+          "allergens": ["Milk"],
+          "vegan_option": true,
+          "features": ["Beautiful layers", "Served in glass"]
+        },
+        {
+          "name": "Americano",
+          "description": "Espresso diluted with hot water - smooth and aromatic",
+          "size_options": ["Regular", "Large"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, hot water",
+          "allergens": [],
+          "vegan_option": true
+        }
+      ]
+    },
+    {
+      "category": "Iced Coffee Drinks",
+      "description": "Refreshing cold coffee beverages perfect for warm days",
+      "icon": "🧊",
+      "seasonal": "Spring/Summer favorites",
+      "items": [
+        {
+          "name": "Iced Latte",
+          "description": "Smooth espresso with cold milk over ice",
+          "size_options": ["Regular", "Large"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, cold milk, ice",
+          "allergens": ["Milk"],
+          "vegan_option": true
+        },
+        {
+          "name": "Caffè Freddo",
+          "description": "Italian-style iced espresso - strong and refreshing",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, ice, optional sugar",
+          "allergens": [],
+          "vegan_option": true
+        }
+      ]
+    },
+    {
+      "category": "Seasonal Specials",
+      "description": "Creative coffee cocktails featuring seasonal flavors",
+      "icon": "⭐",
+      "items": [
+        {
+          "name": "Blackforest-Cherry Latte",
+          "description": "Decadent latte with black forest cherry syrup - a Berlin tribute",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, steamed milk, black forest cherry syrup, whipped cream",
+          "allergens": ["Milk"],
+          "seasonal": "Fall/Winter",
+          "popular": true,
+          "features": ["Instagram-worthy", "Berlin-inspired flavor"]
+        },
+        {
+          "name": "Pumpkin-Spice Latte",
+          "description": "Autumn favorite with warming pumpkin and spice flavors",
+          "size_options": ["Regular", "Large"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, steamed milk, pumpkin-spice syrup, whipped cream",
+          "allergens": ["Milk"],
+          "seasonal": "Fall",
+          "popular": true
+        }
+      ]
+    },
+    {
+      "category": "Specialty Beverages",
+      "description": "Non-coffee drinks and indulgent treats",
+      "icon": "🍫",
+      "items": [
+        {
+          "name": "Hot Chocolate",
+          "description": "Rich, creamy hot chocolate made with premium cocoa",
+          "size_options": ["Regular", "Large"],
+          "price": "Available on request",
+          "ingredients": "Premium cocoa, steamed milk, whipped cream",
+          "allergens": ["Milk"],
+          "vegan_option": true,
+          "popular": true
+        },
+        {
+          "name": "Chai Latte",
+          "description": "Aromatic spiced tea latte with steamed milk",
+          "size_options": ["Regular", "Large"],
+          "price": "Available on request",
+          "ingredients": "Chai tea concentrate, steamed milk, spices",
+          "allergens": ["Milk"],
+          "vegan_option": true
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Japanese green tea latte - vibrant and energizing",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "ingredients": "Matcha green tea powder, steamed milk",
+          "allergens": ["Milk"],
+          "vegan_option": true
+        },
+        {
+          "name": "Red Tea",
+          "description": "Aromatic red tea served hot",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "ingredients": "Premium red tea",
+          "allergens": [],
+          "vegan_option": true
+        },
+        {
+          "name": "Fresh Orange Juice",
+          "description": "Freshly squeezed orange juice",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "ingredients": "Fresh oranges",
+          "allergens": [],
+          "vegan_option": true,
+          "features": ["Freshly squeezed to order"]
+        }
+      ]
+    },
+    {
+      "category": "Winter Warmers",
+      "description": "Seasonal hot drinks for cold Berlin days",
+      "icon": "❄️",
+      "seasonal": "Winter only",
+      "items": [
+        {
+          "name": "Mulled Wine (Glühwein)",
+          "description": "Traditional German spiced hot wine - perfect for Christmas markets",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "ingredients": "Red wine, spices, citrus",
+          "allergens": ["Sulfites"],
+          "seasonal": "Winter/Christmas season",
+          "popular": true,
+          "age_restriction": "18+"
+        },
+        {
+          "name": "Punch",
+          "description": "Warming spiced punch",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "seasonal": "Winter",
+          "alcoholic_version_available": true
+        }
+      ]
+    },
+    {
+      "category": "Adult Beverages",
+      "description": "Coffee cocktails for special occasions",
+      "icon": "🍸",
+      "items": [
+        {
+          "name": "Coffee with Baileys",
+          "description": "Espresso enhanced with Irish cream liqueur",
+          "size_options": ["Regular"],
+          "price": "Available on request",
+          "ingredients": "Caferino espresso, Baileys Irish Cream",
+          "allergens": ["Milk", "Alcohol"],
+          "age_restriction": "18+",
+          "features": ["Event catering favorite"]
+        }
+      ]
+    },
+    {
+      "category": "Food & Snacks",
+      "description": "Fresh pastries and light bites",
+      "icon": "🧁",
+      "items": [
+        {
+          "name": "Cookies",
+          "description": "Freshly baked cookies - various flavors",
+          "price": "Available on request",
+          "allergens": ["Wheat", "Eggs", "Milk", "Nuts (may contain)"],
+          "vegan_option": "Sometimes available"
+        },
+        {
+          "name": "Muffins",
+          "description": "Delicious muffins - rotating flavors",
+          "price": "Available on request",
+          "allergens": ["Wheat", "Eggs", "Milk"],
+          "vegan_option": "Sometimes available"
+        },
+        {
+          "name": "Blueberry Pastries",
+          "description": "Fresh pastries with blueberry filling",
+          "price": "Available on request",
+          "allergens": ["Wheat", "Eggs", "Milk"]
+        }
+      ]
+    }
+  ],
+
+  "milk_alternatives": {
+    "available": true,
+    "options": [
+      "Oat milk (recommended for coffee)",
+      "Soy milk",
+      "Almond milk",
+      "Coconut milk (availability may vary)"
+    ],
+    "additional_charge": "May apply - inquire when ordering"
+  },
+
+  "customization_options": [
+    "Extra shot of espresso",
+    "Sugar/sweetener options",
+    "Milk alternatives",
+    "Decaf coffee available",
+    "Adjust milk foam level",
+    "Temperature preferences"
+  ],
+
+  "dietary_information": {
+    "vegan_friendly": true,
+    "lactose_free_options": true,
+    "gluten_free_options": "Limited - beverages only, food items contain gluten",
+    "sugar_free_options": "Drinks can be prepared without sugar",
+    "allergen_labeling": "Full allergen information available upon request"
+  },
+
+  "event_catering_menu": {
+    "available": true,
+    "description": "Full coffee bar service for corporate events, weddings, private parties",
+    "customization": "Menu can be customized for your event",
+    "booking": "Contact via phone +49 (0) 172 5271644 or email claudia.brose@coffee-bike.partners",
+    "booking_portal": "https://coffee-bike.com/eventplaner/de/",
+    "features": [
+      "Professional barista service",
+      "Vintage Coffee-Bike at your event",
+      "Custom branded cups available",
+      "Self-sufficient operation (no venue hookups needed)",
+      "Flexible menu options",
+      "Accommodates dietary requirements"
+    ]
+  },
+
+  "quality_standards": {
+    "coffee_beans": "Caferino brand - Coffee-Bike's proprietary blend",
+    "preparation": "Professional portafilter espresso machine",
+    "barista": "Claudia Brose - 10 years experience",
+    "certifications": "Made in Germany quality standard",
+    "sustainability": "Recyclable cups available, local service reduces carbon footprint"
+  },
+
+  "locations": [
+    {
+      "location": "Helios Klinikum Emil von Behring",
+      "address": "Walterhöferstraße 11, 14165 Berlin",
+      "hours": "Monday-Friday: 9:00 AM - 5:00 PM, Closed weekends",
+      "type": "Fixed daily location"
+    },
+    {
+      "location": "Preußenallee Weekly Market",
+      "hours": "Friday: 8:00 AM - 1:00 PM",
+      "type": "Weekly market"
+    },
+    {
+      "location": "Event Catering",
+      "description": "Available for corporate events, weddings, private parties throughout Berlin",
+      "type": "Mobile catering"
+    }
+  ],
+
+  "ordering_information": {
+    "walk_up_orders": "Available at Helios Klinikum and weekly market - no reservation needed",
+    "event_bookings": "Contact in advance for event catering",
+    "payment_methods": "Cash, card accepted (verify at location)",
+    "group_orders": "Available for event catering",
+    "pre_orders": "Not typically required for fixed locations, recommended for large event orders"
+  },
+
+  "menu_notes": [
+    "Menu items and availability may vary by location and season",
+    "Seasonal specials rotate throughout the year",
+    "Event catering menu can be fully customized",
+    "All coffee drinks prepared fresh to order",
+    "Food items subject to daily availability",
+    "Prices available upon request or at point of service",
+    "Special dietary requirements can be accommodated with advance notice for events"
+  ]
+}

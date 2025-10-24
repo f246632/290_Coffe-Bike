@@ -1,0 +1,635 @@
+/*
+ * Coffee-Bike Berlin - Responsive CSS
+ * Additional responsive styles and mobile optimizations
+ * Complements style.css with enhanced breakpoints
+ */
+
+/* ===================================
+   TABLE OF CONTENTS
+   ===================================
+   1. Mobile Extra Small (< 375px)
+   2. Mobile Small (375px - 480px)
+   3. Mobile Medium (481px - 576px)
+   4. Tablet Small (577px - 768px)
+   5. Tablet Large (769px - 992px)
+   6. Desktop (993px - 1200px)
+   7. Desktop Large (1201px - 1440px)
+   8. Desktop XL (> 1440px)
+   9. Touch Device Optimizations
+   10. Print Styles
+=================================== */
+
+/* ===================================
+   1. MOBILE EXTRA SMALL (< 375px)
+=================================== */
+@media (max-width: 374px) {
+  :root {
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 0.75rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 8vw, 2.5rem);
+    line-height: 1.1;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .menu-grid,
+  .services-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+}
+
+/* ===================================
+   2. MOBILE SMALL (375px - 480px)
+=================================== */
+@media (min-width: 375px) and (max-width: 480px) {
+  .hero h1 {
+    font-size: clamp(2.25rem, 9vw, 2.75rem);
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .menu-item {
+    padding: 1rem;
+  }
+
+  .contact-form input,
+  .contact-form textarea,
+  .contact-form select {
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+}
+
+/* ===================================
+   3. MOBILE MEDIUM (481px - 576px)
+=================================== */
+@media (min-width: 481px) and (max-width: 576px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .hero-buttons .btn {
+    flex: 1;
+    min-width: 140px;
+  }
+}
+
+/* ===================================
+   4. TABLET SMALL (577px - 768px)
+=================================== */
+@media (min-width: 577px) and (max-width: 768px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .location-content {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Navigation adjustments */
+  nav ul {
+    gap: 1.5rem;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+}
+
+/* ===================================
+   5. TABLET LARGE (769px - 992px)
+=================================== */
+@media (min-width: 769px) and (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .location-content {
+    grid-template-columns: 1.2fr 1fr;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===================================
+   6. DESKTOP (993px - 1200px)
+=================================== */
+@media (min-width: 993px) and (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===================================
+   7. DESKTOP LARGE (1201px - 1440px)
+=================================== */
+@media (min-width: 1201px) and (max-width: 1440px) {
+  .container {
+    max-width: 1140px;
+  }
+
+  .menu-grid,
+  .testimonial-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .footer-content {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===================================
+   8. DESKTOP XL (> 1440px)
+=================================== */
+@media (min-width: 1441px) {
+  .container {
+    max-width: 1320px;
+  }
+
+  .hero h1 {
+    font-size: 4.5rem;
+  }
+
+  .section-title {
+    font-size: 3.5rem;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===================================
+   9. TOUCH DEVICE OPTIMIZATIONS
+=================================== */
+@media (hover: none) and (pointer: coarse) {
+  /* Larger touch targets */
+  .btn,
+  button,
+  a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Remove hover effects on touch devices */
+  .btn:hover,
+  .menu-item:hover,
+  .service-card:hover,
+  .gallery-item:hover {
+    transform: none;
+  }
+
+  /* Touch-friendly navigation */
+  nav a {
+    padding: 0.75rem 1rem;
+  }
+
+  /* Larger form inputs */
+  input,
+  textarea,
+  select {
+    min-height: 44px;
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+
+  /* Disable parallax on touch devices */
+  .parallax {
+    background-attachment: scroll !important;
+  }
+
+  /* Simpler animations for touch devices */
+  * {
+    animation-duration: 0.3s !important;
+    transition-duration: 0.3s !important;
+  }
+}
+
+/* ===================================
+   10. LANDSCAPE ORIENTATION
+=================================== */
+@media (orientation: landscape) and (max-height: 600px) {
+  .hero {
+    min-height: 100vh;
+    padding: 4rem 0 2rem;
+  }
+
+  .hero-content {
+    padding: 2rem 0;
+  }
+
+  section {
+    padding: 3rem 0;
+  }
+
+  .mobile-menu {
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+}
+
+/* ===================================
+   11. PRINT STYLES
+=================================== */
+@media print {
+  /* Hide non-essential elements */
+  nav,
+  .mobile-menu-toggle,
+  .hero-buttons,
+  .cta-section,
+  footer,
+  .gallery,
+  .scroll-to-top {
+    display: none !important;
+  }
+
+  /* Optimize for printing */
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000;
+    background: #fff;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  section {
+    page-break-inside: avoid;
+    padding: 1rem 0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    color: #000;
+  }
+
+  a {
+    text-decoration: underline;
+    color: #000;
+  }
+
+  a[href^="http"]:after {
+    content: " (" attr(href) ")";
+    font-size: 0.9em;
+  }
+
+  .menu-item,
+  .service-card,
+  .testimonial-card {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    page-break-inside: avoid;
+  }
+
+  /* Show contact info prominently */
+  .contact-info {
+    border: 2px solid #000;
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+
+  /* Print QR codes or maps */
+  .location-map {
+    border: 1px solid #ddd;
+    height: 300px;
+  }
+}
+
+/* ===================================
+   12. REDUCED MOTION
+=================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .parallax {
+    background-attachment: scroll !important;
+  }
+}
+
+/* ===================================
+   13. HIGH CONTRAST MODE
+=================================== */
+@media (prefers-contrast: high) {
+  :root {
+    --primary-color: #000;
+    --secondary-color: #000;
+    --text-color: #000;
+    --bg-color: #fff;
+  }
+
+  .btn {
+    border: 2px solid currentColor;
+  }
+
+  .menu-item,
+  .service-card,
+  .testimonial-card {
+    border: 2px solid #000;
+  }
+}
+
+/* ===================================
+   14. DARK MODE SUPPORT (Future)
+=================================== */
+@media (prefers-color-scheme: dark) {
+  /* Uncomment when dark mode is implemented */
+  /*
+  :root {
+    --bg-color: #1a1a1a;
+    --text-color: #f5f5f5;
+    --primary-color: #4CAF50;
+    --card-bg: #2a2a2a;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, #1a2a1a 0%, #0d1d0d 100%);
+  }
+
+  .section {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+  }
+  */
+}
+
+/* ===================================
+   15. ACCESSIBILITY ENHANCEMENTS
+=================================== */
+
+/* Skip to main content link */
+.skip-to-main {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 999;
+  padding: 1rem;
+  background: var(--primary-color);
+  color: white;
+  text-decoration: none;
+}
+
+.skip-to-main:focus {
+  left: 0;
+}
+
+/* Focus indicators */
+*:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Screen reader only text */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ===================================
+   16. UTILITY CLASSES
+=================================== */
+
+/* Responsive visibility */
+.hide-mobile {
+  display: none;
+}
+
+@media (min-width: 769px) {
+  .hide-mobile {
+    display: block;
+  }
+  .hide-desktop {
+    display: none;
+  }
+}
+
+/* Responsive text alignment */
+.text-center-mobile {
+  text-align: center;
+}
+
+@media (min-width: 769px) {
+  .text-center-mobile {
+    text-align: left;
+  }
+}
+
+/* Responsive spacing */
+.mb-mobile-only {
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 769px) {
+  .mb-mobile-only {
+    margin-bottom: 0;
+  }
+}
+
+/* Container variations */
+.container-fluid {
+  width: 100%;
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
+.container-narrow {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Aspect ratio helpers */
+.aspect-16-9 {
+  aspect-ratio: 16 / 9;
+}
+
+.aspect-4-3 {
+  aspect-ratio: 4 / 3;
+}
+
+.aspect-1-1 {
+  aspect-ratio: 1 / 1;
+}
+
+/* Image optimization */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.lazy-image {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.lazy-image.loaded {
+  opacity: 1;
+}
+
+/* Loading states */
+.loading {
+  position: relative;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.loading::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border: 2px solid var(--primary-color);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spinner 0.6s linear infinite;
+}
+
+@keyframes spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}
